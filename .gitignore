@@ -1,0 +1,24 @@
+# Simulation outputs
+*.fsdb
+*.vcd
+*.vpd
+simv
+simv.daidir/
+csrc/
+ucli.key
+vc_hdrs.h
+*.log
+DVEfiles/
+inter.vpd
+
+# Build artifacts
+*.o
+*.so
+*.a
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude
+.claude/
